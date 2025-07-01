@@ -1,0 +1,27 @@
+:root {
+    --color-primary: #e81;
+    --color-grey-1 : #222;
+    --color-grey-2 : #555;
+    --color-grey-3 : #888;
+    --color-grey-4 : #bbb;
+    --color-grey-5 : #eee;
+
+    --font-xxs: 12px;
+    --font-xs : 14px;
+    --font-s  : 16px;
+    --font-m  : 20px;
+    --font-l  : 24px;
+    --font-xl : 36px;
+    --font-xxl: 48px;
+
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+body {
+    min-height: 100vh;
+    font-family: "Comfortaa", sans-serif;
+}
