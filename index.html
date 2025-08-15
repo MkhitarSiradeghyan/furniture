@@ -4,27 +4,378 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Document</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+      integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <script
+      src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/js/all.min.js"
+      integrity="sha512-b+nQTCdtTBIRIbraqNEwsjB6UvL3UEMkXnhzd8awtCYh0Kcsjl9uEgwVFVbhoj3uu1DO1ZMacNvLoyJJiNfcvg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    ></script>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@300..700&display=swap" rel="stylesheet"/>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      rel="stylesheet"
+    />
     <link rel="stylesheet" href="main.css" />
   </head>
   <body>
     <header class="header">
-        <div class="container">
-            <div class="header_wrap">
-                <div class="header_logo">Artash</div>
-                <nav class="header_nav">
-                    <menu class="header_menu">
-                        <li class="header_item"><a href="" class="header_link">Home</a></li>
-                        <li class="header_item"><a href="" class="header_link">Home</a></li>
-                        <li class="header_item"><a href="" class="header_link">Home</a></li>
-                        <li class="header_item"><a href="" class="header_link">Home</a></li>
-                    </menu>
-                </nav>
-                
+      <div class="container">
+        <div class="header_wrap">
+          <a href="/" class="header_logo">Artash</a>
+          <nav class="header_nav">
+            <menu class="header_menu">
+              <li class="header_item">
+                <a href="" class="header_link">Home</a>
+              </li>
+              <li class="header_item">
+                <a href="" class="header_link">Home</a>
+              </li>
+              <li class="header_item">
+                <a href="" class="header_link">Home</a>
+              </li>
+              <li class="header_item">
+                <a href="" class="header_link">Home</a>
+              </li>
+            </menu>
+          </nav>
+          <div class="header_cart">
+            <div class="header_cart_icon">
+              <i class="fa-solid fa-bag-shopping"></i>
             </div>
+            <div class="header_cart_count">0</div>
+          </div>
         </div>
+      </div>
     </header>
+    <main>
+      <section class="hero">
+        <div class="container">
+          <div class="hero_wrap">
+            <h1 class="hero_title">
+              Make your interior more minimalistic & modern
+            </h1>
+            <p class="hero_text">
+              Turn your room with panto into a lot more minimalist and modern
+              with ease and speed
+            </p>
+            <form class="hero_form">
+              <input
+                class="hero_input"
+                type="text"
+                placeholder="Search furniture"
+              />
+              <button class="hero_button" type="submit">
+                <i class="fa-solid fa-magnifying-glass"></i>
+              </button>
+            </form>
+          </div>
+        </div>
+      </section>
+      <section class="benefits">
+        <div class="container">
+          <div class="benefits_wrap">
+            <h2 class="benefits_title">Why Choose Us</h2>
+            <div class="benefits_block">
+              <div class="benefits_item">
+                <h3 class="benefits_name">Luxury facilities</h3>
+                <p class="benefits_text">
+                  The advantage of hiring a workspace with us is that givees you
+                  comfortable service and all-around facilities.
+                </p>
+                <a href="" class="benefits_link"
+                  ><span>More info</span
+                  ><i class="fa-solid fa-arrow-right-long"></i
+                ></a>
+              </div>
+              <div class="benefits_item">
+                <h3 class="benefits_name">Affordable Price</h3>
+                <p class="benefits_text">
+                  You can get a workspace of the highst quality at an affordable
+                  price and still enjoy the facilities that are oly here.
+                </p>
+                <a href="" class="benefits_link"
+                  ><span>More info</span
+                  ><i class="fa-solid fa-arrow-right-long"></i
+                ></a>
+              </div>
+              <div class="benefits_item">
+                <h3 class="benefits_name">Many Choices</h3>
+                <p class="benefits_text">
+                  We provide many unique work space choices so that you can
+                  choose the workspace to your liking.
+                </p>
+                <a href="" class="benefits_link"
+                  ><span>More info</span
+                  ><i class="fa-solid fa-arrow-right-long"></i
+                ></a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="best">
+        <div class="container">
+          <div class="best_wrap">
+            <h2 class="best_heading">Best Selling Product</h2>
+            <div class="best_slider">
+              <div class="best_item">
+                <div class="best_img">
+                  <img src="./img/chair_1.png" alt="" />
+                </div>
+                <div class="best_info">
+                  <div class="best_subtitle">Chair</div>
+                  <div class="best_title">Sakarias Armchair</div>
+                  <div class="best_rate">
+                    <div class="best_star">
+                      <i class="fa-solid fa-star"></i>
+                    </div>
+                    <div class="best_star">
+                      <i class="fa-solid fa-star"></i>
+                    </div>
+                    <div class="best_star">
+                      <i class="fa-solid fa-star"></i>
+                    </div>
+                    <div class="best_star">
+                      <i class="fa-solid fa-star"></i>
+                    </div>
+                    <div class="best_star">
+                      <i class="fa-solid fa-star"></i>
+                    </div>
+                  </div>
+                  <div class="best_buy">
+                    <div class="best_price">
+                      <small>$</small>
+                      <span>358</span>
+                    </div>
+                    <div class="best_button">+</div>
+                  </div>
+                </div>
+              </div>
+              <div class="best_item">
+                <div class="best_img">
+                  <img src="./img/chair_2.png" alt="" />
+                </div>
+                <div class="best_info">
+                  <div class="best_subtitle">Chair</div>
+                  <div class="best_title">Sakarias Armchair</div>
+                  <div class="best_rate">
+                    <div class="best_star">
+                      <i class="fa-solid fa-star"></i>
+                    </div>
+                    <div class="best_star">
+                      <i class="fa-solid fa-star"></i>
+                    </div>
+                    <div class="best_star">
+                      <i class="fa-solid fa-star"></i>
+                    </div>
+                    <div class="best_star">
+                      <i class="fa-solid fa-star"></i>
+                    </div>
+                    <div class="best_star">
+                      <i class="fa-solid fa-star"></i>
+                    </div>
+                  </div>
+                  <div class="best_buy">
+                    <div class="best_price">
+                      <small>$</small>
+                      <span>358</span>
+                    </div>
+                    <div class="best_button">+</div>
+                  </div>
+                </div>
+              </div>
+              <div class="best_item">
+                <div class="best_img">
+                  <img src="./img/chair_3.png" alt="" />
+                </div>
+                <div class="best_info">
+                  <div class="best_subtitle">Chair</div>
+                  <div class="best_title">Sakarias Armchair</div>
+                  <div class="best_rate">
+                    <div class="best_star">
+                      <i class="fa-solid fa-star"></i>
+                    </div>
+                    <div class="best_star">
+                      <i class="fa-solid fa-star"></i>
+                    </div>
+                    <div class="best_star">
+                      <i class="fa-solid fa-star"></i>
+                    </div>
+                    <div class="best_star">
+                      <i class="fa-solid fa-star"></i>
+                    </div>
+                    <div class="best_star">
+                      <i class="fa-solid fa-star"></i>
+                    </div>
+                  </div>
+                  <div class="best_buy">
+                    <div class="best_price">
+                      <small>$</small>
+                      <span>358</span>
+                    </div>
+                    <div class="best_button">+</div>
+                  </div>
+                </div>
+              </div>
+              <div class="best_item">
+                <div class="best_img">
+                  <img src="./img/chair_4.png" alt="" />
+                </div>
+                <div class="best_info">
+                  <div class="best_subtitle">Chair</div>
+                  <div class="best_title">Sakarias Armchair</div>
+                  <div class="best_rate">
+                    <div class="best_star">
+                      <i class="fa-solid fa-star"></i>
+                    </div>
+                    <div class="best_star">
+                      <i class="fa-solid fa-star"></i>
+                    </div>
+                    <div class="best_star">
+                      <i class="fa-solid fa-star"></i>
+                    </div>
+                    <div class="best_star">
+                      <i class="fa-solid fa-star"></i>
+                    </div>
+                    <div class="best_star">
+                      <i class="fa-solid fa-star"></i>
+                    </div>
+                  </div>
+                  <div class="best_buy">
+                    <div class="best_price">
+                      <small>$</small>
+                      <span>358</span>
+                    </div>
+                    <div class="best_button">+</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="best_more">
+              <a href="" class="benefits_link"
+                ><span>More info</span
+                ><i class="fa-solid fa-arrow-right-long"></i
+              ></a>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="about" id="about">
+        <div class="container">
+          <div class="about_wrap">
+            <div class="about_block">
+              <div class="about_img">
+                <img src="./img/about_2.png" alt="" />
+              </div>
+              <div class="about_info">
+                <h3 class="about_subtitle">experiences</h3>
+                <h2 class="about_title">we provide you the best experience</h2>
+                <p class="about_text">
+                  You don't have to worry about the result because all of these
+                  interiors are made by people who are professionals in their
+                  fields with an elegant and lucurious style and with premium
+                  quality materials
+                </p>
+                <a href="" class="benefits_link">
+                  <span>More Info</span
+                  ><i class="fa-solid fa-arrow-right-long"></i>
+                </a>
+              </div>
+            </div>
+            <div class="about_block">
+              <div class="about_img">
+                <img src="./img/about_2.png" alt="" />
+              </div>
+              <div class="about_info">
+                <h3 class="about_subtitle">Materials</h3>
+                <h2 class="about_title">
+                  Very serious materials for making furniture
+                </h2>
+                <p class="about_text">
+                  Because panto was very serious about designing furniture for
+                  our environment, using a very expensive and famous capital but
+                  at a relatively low price
+                </p>
+                <a href="" class="benefits_link">
+                  <span>More Info</span
+                  ><i class="fa-solid fa-arrow-right-long"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="shop" id="shop">
+        <div class="container">
+          <div class="shop_wrap">
+            <h3 class="shop_subtitle">Testimonials</h3>
+            <h2 class="shop_title">Our Client Reviews</h2>
+            <div class="shop_list">
+              <div class="shop_card">
+                <div class="shop_info">
+                  <div class="shop_img"><img src="./img/avatar.png" alt="" /></div>
+                  <h4 class="shop_name">Karen Demirchyan</h4>
+                  <h5 class="shop_prof">Metro sarqox</h5>
+                  <p class="shop_text">
+                    Lorem ipsum dolor sit amet, consectetur adipisicing elit. Distinctio animi vero molestiae atque sit dolorem.
+                  </p>
+                  <div class="shop_rate">
+                    <i class="fa-solid fa-star"></i
+                    ><i class="fa-solid fa-star"></i
+                    ><i class="fa-solid fa-star"></i
+                    ><i class="fa-solid fa-star"></i
+                    ><i class="fa-solid fa-star"></i>
+                  </div>
+                </div>
+              </div>
+              <div class="shop_card">
+                <div class="shop_info">
+                  <div class="shop_img"><img src="./img/avatar.png" alt="" /></div>
+                  <h4 class="shop_name">Albert Einstein</h4>
+                  <h5 class="shop_prof">Lav txa</h5>
+                  <p class="shop_text">
+                    Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                    Illum blanditiis veritatis dolores aliquam laborum quasi?
+                  </p>
+                  <div class="shop_rate">
+                    <i class="fa-solid fa-star"></i
+                    ><i class="fa-solid fa-star"></i
+                    ><i class="fa-solid fa-star"></i
+                    ><i class="fa-solid fa-star"></i
+                    ><i class="fa-solid fa-star"></i>
+                  </div>
+                </div>
+              </div>
+              <div class="shop_card">
+                <div class="shop_info">
+                  <div class="shop_img"><img src="./img/avatar.png" alt="" /></div>
+                  <h4 class="shop_name">Sasunci Davit</h4>
+                  <h5 class="shop_prof">Dziu gorc anox</h5>
+                  <p class="shop_text">
+                    Lorem ipsum dolor sit amet consectetur, adipisicing elit.
+                    Inventore porro magni aspernatur numquam non. Accusantium.
+                  </p>
+                  <div class="shop_rate">
+                    <i class="fa-solid fa-star"></i
+                    ><i class="fa-solid fa-star"></i
+                    ><i class="fa-solid fa-star"></i
+                    ><i class="fa-solid fa-star"></i
+                    ><i class="fa-solid fa-star"></i>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
   </body>
 </html>
