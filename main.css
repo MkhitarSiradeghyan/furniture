@@ -1,19 +1,19 @@
 :root {
   --color-primary: #e81;
-  --color-dark   : #0d1b39;
-  --color-grey-1 : #222;
-  --color-grey-2 : #555;
-  --color-grey-3 : #888;
-  --color-grey-4 : #bbb;
-  --color-grey-5 : #eee;
+  --color-dark: #0d1b39;
+  --color-grey-1: #222;
+  --color-grey-2: #555;
+  --color-grey-3: #888;
+  --color-grey-4: #bbb;
+  --color-grey-5: #eee;
 
-  --font-xxs: 12px;
-  --font-xs : 14px;
-  --font-s  : 16px;
-  --font-m  : 18px;
-  --font-l  : 24px;
-  --font-xl : 36px;
-  --font-xxl: 42px;
+  --font-xxs: clamp(8px, 4vw, 12px);
+  --font-xs: clamp(12px, 5vw, 14px);
+  --font-s: clamp(14px, 6vw, 16px);
+  --font-m: clamp(16px, 7vw, 18px);
+  --font-l: clamp(20px, 8vw, 24px);
+  --font-xl: clamp(30px, 10vw, 32px);
+  --font-xxl: clamp(32px, 12vw, 36px);
 
   --radius-full: calc(infinity * 1px);
 
@@ -39,13 +39,13 @@ a {
   text-decoration: none;
 }
 h1 {
-  font-size: clamp(var(--font-m), 10vw, 72px);
+  font-size: var(--font-xxl);
 }
 h2 {
-  font-size: clamp(var(--font-s), 8vw, var(--font-xl));
+  font-size: var(--font-xl);
 }
 h3 {
-  font-size: clamp(var(--font-xs), 6vw, var(--font-m));
+  font-size: var(--font-l);
 }
 .container {
   width: 90%;
@@ -98,6 +98,52 @@ h3 {
   border-radius: var(--radius-full);
   font-size: var(--font-xxs);
 }
+
+#check {
+  display: none;
+}
+.burger {
+  height: 1em;
+  aspect-ratio: 4 / 3;
+  position: relative;
+  display: none;
+  cursor: pointer;
+}
+.line {
+  background: #fff;
+  height: 1px;
+  position: absolute;
+  width: 100%;
+  transition: var(--transition);
+}
+.t {
+  top: 0;
+  left: 0;
+}
+.m {
+  top: 50%;
+  left: 0;
+  translate: 0 -50%;
+}
+.b {
+  top: 100%;
+  translate: 0 -100%;
+}
+#check:checked ~ .burger > .t {
+  rotate: 225deg;
+  top: 50%;
+  left: 50%;
+  translate: -50% -50%;
+}
+#check:checked ~ .burger > .b {
+  rotate: -225deg;
+  top: 50%;
+  left: 50%;
+  translate: -50% -50%;
+}
+#check:checked ~ .burger > .m {
+  opacity: 0;
+}
 .hero {
   height: 100vh;
   background: url("./img/hero.jpg") no-repeat center top / cover;
@@ -121,7 +167,7 @@ h3 {
   color: #fff;
 }
 .hero_text {
-  font-size: clamp(var(--font-xs), 3vw, var(--font-l));
+  font-size: var(--font-xs);
   color: #fff;
 }
 .hero_form {
@@ -382,13 +428,13 @@ h3 {
   justify-content: end;
   height: 600px;
 }
-.shop_card:nth-child(1){
+.shop_card:nth-child(1) {
   background-image: url("./img/1.png");
 }
-.shop_card:nth-child(2){
+.shop_card:nth-child(2) {
   background-image: url("./img/2.png");
 }
-.shop_card:nth-child(3){
+.shop_card:nth-child(3) {
   background-image: url("./img/3.png");
 }
 .shop_info {
@@ -420,4 +466,30 @@ h3 {
   display: block;
   border-radius: var(--radius-full);
   box-shadow: 0 10px 20px var(--color-grey-4);
+}
+
+@media screen and (min-width: 320px) and (max-width: 567px) {
+  .burger {
+    display: block;
+  }
+  .header_nav {
+    width: 100vw;
+    height: calc(100vh - 4em);
+    position: fixed;
+    top: 4em;
+    left: 100%;
+    background: #000e;
+    transition: var(--transition);
+  }
+  .header_menu {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+  }
+  #check:checked ~ .header_nav {
+    left: 0;
+  }
 }
